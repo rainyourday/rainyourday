@@ -64,7 +64,7 @@ Yumes:
 
 ☂︎ The Dark Lord ᵐⁱʳʳᵒʳˢʰᵃʳⁱⁿᵍ ʸᵘᵐᵉ | Animation vs Animator
 
-☔︎︎ Medkit ˢʸⁿᵖᵃᵗʰ ⁺ ˢᵉˡᵉᶜᵗⁱᵛᵉ ʸᵘᵐᵉ | PHIGHTING! « DOUBLES IWC »
+☔︎︎ Medkit ˢʸⁿᵖᵃᵗʰ ⁺ ˢᵉˡᵉᶜᵗⁱᵛᵉˢʰᵃʳⁱⁿᵍ ʸᵘᵐᵉ | PHIGHTING!　« ᴅᴏᴜʙʟᴇs ɪᴡᴄ »
 
 ☔︎︎ Aizawa Shouta ᶠᵃᵐⁱˡⁱᵃˡ ʸᵘᵐᵉ | My Hero Academia
 
